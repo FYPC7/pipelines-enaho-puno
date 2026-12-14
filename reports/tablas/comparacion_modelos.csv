@@ -1,0 +1,6 @@
+modelo,AUC,AUC_desv,exactitud_balanceada
+Referencia (sin información),0.5,0.0,0.5
+KNN sin escalar,0.609,0.033,0.53
+KNN con pipeline (escalado),0.683,0.033,0.561
+Regresión logística,0.695,0.02,0.584
+Bosque aleatorio (sin escalar),0.698,0.056,0.599
