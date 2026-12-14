@@ -1,0 +1,7 @@
+,Datos originales,MCAR,MAR,MNAR
+Iterativa,0.721,0.702,0.706,0.7
+KNN con escalado,0.721,0.695,0.699,0.69
+KNN sin escalar,0.721,0.699,0.699,0.69
+Media,0.721,0.695,0.701,0.692
+Mediana,0.721,0.688,0.699,0.683
+Mediana + indicador,0.721,0.694,0.7,0.691
