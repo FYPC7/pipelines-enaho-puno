@@ -1,0 +1,4 @@
+caso,correcto,con_fuga
+A. Fuga por la respuesta (AUC),0.723,0.995
+B. Fuga por selección con ruido puro (exactitud),0.58,1.0
+C. Fuga por preprocesamiento (AUC),0.669,0.667
