@@ -1,0 +1,9 @@
+# Entorno y caché
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Datos originales del INEI (pesan mucho; se descargan con data/raw/LEEME.md)
+data/raw/*
+!data/raw/LEEME.md
